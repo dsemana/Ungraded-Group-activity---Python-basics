@@ -2,7 +2,7 @@
 
 A Python program that collects user information, converts it to binary format, and saves it to a file.
 
-## Overview
+## Overview     
 
 This program demonstrates:
 - Input validation
